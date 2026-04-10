@@ -1,0 +1,38 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# IDE
+.vscode/
+.idea/
+*.code-workspace
+
+# Office temp files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# Output files (regenerable)
+*.xlsx
+*.pdf
+*.html
+
+# Secrets
+.env
+*.key
+*.pem
+
+# Project config (internal)
+.project-config.json
